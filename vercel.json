@@ -1,0 +1,10 @@
+{
+  "version": 3,
+  "build": {
+    "command": "npm run build",
+    "env": {
+      "OPENAI_API_KEY": "@openai_api_key",
+      "DATABASE_URL": "@database_url"
+    }
+  }
+}
